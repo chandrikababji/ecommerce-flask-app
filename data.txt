@@ -1,0 +1,5 @@
+#hashing(bcrypt):to store passwords securely using hashing
+
+#in razorpay cards
+(use onlie rzorpay visa number and skip otp)
+4100 2800 0000 1007
